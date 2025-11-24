@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cita-Citakuya - Raih Impianmu!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Cita-Citakuya<span class="dot">.com</span></h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="input-section" class="card active">
+            <h2>Hobi Kamu Apa?</h2>
+            <p>Yuk, ceritakan hobi kamu, nanti aku bantu kasih ide cita-cita yang cocok!</p>
+            <div class="input-group">
+                <i class='bx bx-brush icon'></i>
+                <input type="text" id="hobby-input" placeholder="Contoh: menulis, melukis, coding, memasak...">
+            </div>
+            <button id="submit-hobby" class="btn primary">Cari Cita-Cita <i class='bx bx-search'></i></button>
+        </section>
+
+        <section id="result-section" class="card hidden">
+            <h2 id="result-title"></h2>
+            <div class="result-content">
+                <i class='bx bx-bulb result-icon'></i>
+                <p id="result-description"></p>
+            </div>
+            <button id="reset-button" class="btn secondary"><i class='bx bx-rotate-left'></i> Coba Hobi Lain</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Cita-Citakuya. Semua impian berawal dari hobi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script> 
+</body>
+</html>
